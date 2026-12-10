@@ -14,7 +14,7 @@ My graduate research uses publicly available recordings from the International B
 ### Previous academic projects
 
 **Computational neuroscience**
-- **[Extracellular spike sorting (2019)](https://github.com/SamGhanbarzadeh0/Extracellular-Spike-Sorting):** Comparative evaluation of detection, feature extraction, and clustering methods using reference-annotated simulated recordings. The published repository includes the 2026 Python validation and documentation.
+- **[Extracellular spike sorting (2019)](https://github.com/SamGhanbarzadeh0/Computational-Neuroscience/tree/main/09%20-%20Extracellular%20Spike%20Sorting):** Comparative evaluation of detection, feature extraction, and clustering methods using reference-annotated simulated recordings. The published repository includes the 2026 Python validation and documentation.
 - **Neural response encoding and decoding:** Academic work examining quantitative descriptions of neural responses and their relationship to experimental variables.
 
 **Brain–computer interfaces**
@@ -24,7 +24,7 @@ The neural response encoding/decoding project is not yet hosted as a standalone 
 
 ### Public code
 
-**[Extracellular Spike Sorting](https://github.com/SamGhanbarzadeh0/Extracellular-Spike-Sorting)** — Nine-method benchmark on reference-annotated simulations, with archived validation results, figures, and reproducibility documentation.
+**[Computational Neuroscience](https://github.com/SamGhanbarzadeh0/Computational-Neuroscience)** — A collection of studies on neural coding, network dynamics, learning, memory, and decision-making. Project 09 contains the extracellular spike sorting benchmark; projects 01–08 are planned.
 
 **[Electrophysiology](https://github.com/SamGhanbarzadeh0/Electrophysiology)** — Nine Python projects from my graduate coursework in electrophysiology. Hodgkin–Huxley membrane and cable models are used to study temperature-dependent excitability, axonal conduction and ion channel blockade. Other notebooks examine synaptic integration, neural circuit motifs, visual lateral inhibition, auditory frequency tuning, mechanoreceptor adaptation and Hebbian conditioning. A recurrent network of 1,000 adaptive exponential integrate-and-fire neurons models transitions between asynchronous activity and seizure-like bursting. The numerical analyses include parameter sweeps, convergence tests and comparisons with reference solutions.
 
