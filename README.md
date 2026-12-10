@@ -30,7 +30,9 @@ The neural response encoding/decoding project is not yet hosted as a standalone 
 
 **[Machine Learning — SVM and SVR](https://github.com/SamGhanbarzadeh0/Machine-Learning)** — Python implementations of support vector machines and support vector regression from first principles, covering constrained optimization, kernel methods, and multiclass classification. The implementations are evaluated on the UCI Dermatology and NHANES datasets and compared with scikit-learn.
 
-**[Image and Signal Processing in MATLAB](https://github.com/SamGhanbarzadeh0/Innovation-Showcase-)** — Implementations and numerical tests for image and signal processing, with preserved historical code, reproducible benchmarks, and documented limitations.
+**[Image Processing](https://github.com/SamGhanbarzadeh0/Image-Processing)** — MATLAB implementations of Otsu, local mean, Wellner-style and Bradley-style thresholding, with segmentation experiments on synthetic and sample images.
+
+**[Signal Processing](https://github.com/SamGhanbarzadeh0/Signal-Processing)** — MATLAB examples of continuous- and discrete-time signals, accompanied by plots and numerical signal samples.
 
 ### Research areas and tools
 
