@@ -13,18 +13,20 @@ My graduate research uses publicly available recordings from the International B
 
 ### Previous academic projects
 
-**Computational neuroscience**
+**[Computational neuroscience](https://github.com/SamGhanbarzadeh0/Computational-Neuroscience)**
 - **[Extracellular spike sorting (2019)](https://github.com/SamGhanbarzadeh0/Computational-Neuroscience/tree/main/09%20-%20Extracellular%20Spike%20Sorting):** Comparative evaluation of detection, feature extraction, and clustering methods using reference-annotated simulated recordings. The published repository includes the 2026 Python validation and documentation.
 - **Neural response encoding and decoding:** Academic work examining quantitative descriptions of neural responses and their relationship to experimental variables.
 
-**Brain–computer interfaces**
-- **[Motor-imagery EEG classification (2018)](https://github.com/SamGhanbarzadeh0/BCI-Motor-Imagery):** Initially developed in MATLAB. A subsequent Python CSP benchmark is undergoing technical review before public release.
+**[Brain–computer interfaces](https://github.com/SamGhanbarzadeh0/Brain-Computer-Interfaces)**
+- **[Motor-imagery EEG classification (2018)](https://github.com/SamGhanbarzadeh0/Brain-Computer-Interfaces/tree/main/Motor-imagery%20EEG%20classification):** Initially developed in MATLAB. A subsequent Python CSP benchmark is undergoing technical review before public release.
 
-The neural response encoding/decoding project is not yet hosted as a standalone public repository. The motor-imagery EEG repository is an empty placeholder; its code, notebooks, and results have not yet been published.
+The neural response encoding/decoding project is not yet hosted as a standalone public repository. The motor-imagery EEG project is listed under Brain–computer interfaces; its code, notebooks, and results have not yet been published.
 
 ### Public code
 
 **[Computational Neuroscience](https://github.com/SamGhanbarzadeh0/Computational-Neuroscience)** — A collection of studies on neural coding, network dynamics, learning, memory, and decision-making. Project 09 contains the extracellular spike sorting benchmark; projects 01–08 are planned.
+
+**[Brain–Computer Interfaces](https://github.com/SamGhanbarzadeh0/Brain-Computer-Interfaces)** — Motor-imagery EEG classification on BCI Competition IV Dataset 1, using common spatial patterns (CSP) and leakage-aware evaluation. The project index is public; the MATLAB and Python materials are not yet published.
 
 **[Electrophysiology](https://github.com/SamGhanbarzadeh0/Electrophysiology)** — Nine Python projects from my graduate coursework in electrophysiology. Hodgkin–Huxley membrane and cable models are used to study temperature-dependent excitability, axonal conduction and ion channel blockade. Other notebooks examine synaptic integration, neural circuit motifs, visual lateral inhibition, auditory frequency tuning, mechanoreceptor adaptation and Hebbian conditioning. A recurrent network of 1,000 adaptive exponential integrate-and-fire neurons models transitions between asynchronous activity and seizure-like bursting. The numerical analyses include parameter sweeps, convergence tests and comparisons with reference solutions.
 
