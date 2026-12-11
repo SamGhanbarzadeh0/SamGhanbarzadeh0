@@ -7,7 +7,7 @@ My work combines neural electrophysiology, computational neuroscience, and signa
 
 ### Current research
 
-**IBL Brain-Wide Map — Neural Electrophysiology and Behavioral Data Analysis**
+**[IBL Brain-Wide Map — Neural Electrophysiology and Behavioral Data Analysis](https://github.com/SamGhanbarzadeh0/IBL-Brain-Wide-Map-Neural-Electrophysiology-and-Behavioral-Data-Analysis)**
 
 My graduate research uses publicly available recordings from the International Brain Laboratory, including pre-sorted spike trains, local field potentials (LFP), and associated behavioral measurements. I work on data preparation, quality assessment, and quantitative analysis of these recordings.
 
