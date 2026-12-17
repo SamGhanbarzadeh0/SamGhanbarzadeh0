@@ -15,7 +15,10 @@ My graduate research uses pre-sorted spike trains, local field potentials (LFPs)
 
 ### [Computational Neuroscience](https://github.com/SamGhanbarzadeh0/Computational-Neuroscience)
 
-Eight planned studies cover neural encoding and spike-train models, population coding and information theory, efficient coding and learning, and nonlinear and stochastic network dynamics. Later studies address attractor models of working memory, decision-making, recurrent computation and the geometry of neural dynamics, followed by latent-state inference. A ninth study, [Extracellular Spike Sorting](https://github.com/SamGhanbarzadeh0/Computational-Neuroscience/tree/main/09%20-%20Extracellular%20Spike%20Sorting), is available. Based on my 2019 work, it compares nine clustering methods on five simulated recordings with reference spike labels; the Python implementation and numerical experiments were updated in 2026.
+Eight planned studies connect the statistical description of neural responses with mathematical models of neural computation. The first will use retinal ganglion cell recordings to estimate receptive fields and assess how stimulus features and recent spikes predict firing. The next three focus on history-dependent decisions, selective evidence integration in recurrent networks, and latent population dynamics inferred from spike trains. Their methods include drift-diffusion models, low-rank recurrent dynamics and linear state-space models. The remaining studies examine Bayesian population decoding and Fisher information, synaptic learning and sparse sensory representations, nonlinear excitatory-inhibitory networks, and discrete and continuous attractors for working memory.
+
+[Extracellular spike sorting](https://github.com/SamGhanbarzadeh0/Computational-Neuroscience/tree/main/09%20-%20Extracellular%20Spike%20Sorting) is already available as the ninth project. It extends my 2019 work with a Python comparison of nine clustering methods on five simulated recordings with reference spike labels.
+
 
 ### [Electrophysiology](https://github.com/SamGhanbarzadeh0/Electrophysiology)
 
