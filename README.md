@@ -24,6 +24,10 @@ Eight planned studies connect the statistical description of neural responses wi
 
 Nine Python studies examine the biophysics of membrane excitation, synaptic integration and neural circuits. Hodgkin-Huxley and cable models describe temperature-dependent excitability, conduction and ion channel blockade. Other studies model visual lateral inhibition, auditory frequency tuning, mechanoreceptor adaptation and associative conditioning. The final study uses a recurrent network of 1,000 adaptive exponential integrate-and-fire neurons to investigate asynchronous firing, synchronized bursts and their response to current stimulation.
 
+### [Brain-Computer Interfaces](https://github.com/SamGhanbarzadeh0/Brain-Computer-Interfaces)
+
+Nine studies on neural decoding from scalp EEG, electrocorticography (ECoG) and intracortical recordings. The first extends my earlier MATLAB work on motor imagery with a Python comparison of seven families of common spatial patterns and 30 classifiers on BCI Competition IV Dataset 1. Its implementation is being prepared for release. The remaining studies will examine Riemannian EEG classification and adaptation across subjects and sessions, P300 and SSVEP communication, continuous finger and hand movement decoding, neural population dynamics and decoder stability across recording days, speech neuroprosthetics, and asynchronous neural control with simulated feedback.
+
 ### [Machine Learning](https://github.com/SamGhanbarzadeh0/Machine-Learning)
 
 Mathematical derivations and Python implementations of statistical learning methods, with applications to biomedical data. The first study examines support vector classification and regression, including numerical experiments on the UCI Dermatology and NHANES datasets. Planned studies cover discriminant analysis, generalized linear models, latent-variable and state-space models, Riemannian geometry, Gaussian processes, ensemble methods and neural networks.
